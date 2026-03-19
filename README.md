@@ -1,0 +1,1 @@
+Source code for the *[kz](https://microsoftedge.microsoft.com/addons/detail/kz/oenobkjgacoiknfpamaohhfnjkmcmpea)* extension on Microsoft Edge.
